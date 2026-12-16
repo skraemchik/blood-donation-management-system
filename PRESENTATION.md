@@ -13,7 +13,7 @@ Register donor → record donation → update stock → register request → che
 `Person` (abstract) is the parent. `Donor` and `Recipient` extend it. `BloodBank` owns records and rules. `Main` handles the menu. `BloodType` validates groups.
 
 ## Slide 5 — OOP criteria
-Encapsulation: private fields and validation. Inheritance: donor/recipient reuse Person. Abstraction: abstract Person contract. Polymorphism: Person[] holds both child types and overridden `describe()` prints each correctly.
+Encapsulation: private fields and validation. Inheritance: donor/recipient reuse Person. Abstraction: abstract Person contract. Polymorphism: Person[] holds both child types and overridden `describe()` prints each correctly. Overloading: donor search accepts a blood type or a type plus minimum age.
 
 ## Slide 6 — Arrays and algorithms
 Fixed object arrays plus active counts. Loops implement adding, ID search, blood type filtering, and deletion by shifting elements left.
