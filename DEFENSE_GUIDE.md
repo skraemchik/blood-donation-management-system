@@ -30,7 +30,7 @@ Stores the eight accepted ABO/Rh labels and provides `isValid`. This avoids slig
 
 ### `BloodBank`
 
-Owns `Person[]`, `Donor[]`, `Recipient[]`, and an integer stock array. Separate count fields tell the program how many array slots are actually occupied. Add methods check capacity and duplicate IDs. Search and filtering use `for` loops. Removal shifts later entries left and clears the now-unused last slot. `getPeople`, `getDonors`, and `getRecipients` return copies containing only active records.
+Owns `Person[]`, `Donor[]`, `Recipient[]`, and an integer stock array. Separate count fields tell the program how many array slots are actually occupied. Add methods check capacity and duplicate IDs. Search and filtering use `for` loops. The overloaded `findDonorsByType(String)` and `findDonorsByType(String, int)` methods filter by type alone or by type plus minimum age. Removal shifts later entries left and clears the now-unused last slot. `getPeople`, `getDonors`, and `getRecipients` return copies containing only active records.
 
 ### `Main`
 
@@ -38,7 +38,7 @@ Prints the menu inside a `while` loop. A `switch` selects the action. `readInt` 
 
 ### `SelfTest`
 
-Runs seven small checks without a test framework: find, type filter, donation, fulfillment, stock deduction, removal, and invalid type rejection. An assertion failure stops the test with a clear message.
+Runs eight small checks without a test framework: find, type filter, overloaded type-and-age filter, donation, fulfillment, stock deduction, removal, and invalid type rejection. An assertion failure stops the test with a clear message.
 
 ## 4. Live demonstration script
 
