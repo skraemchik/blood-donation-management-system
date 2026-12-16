@@ -7,6 +7,7 @@ A beginner-friendly Java console project for maintaining blood donors, recipient
 - Encapsulated classes with private fields, constructors, getters, and validated setters.
 - Inheritance: `Donor` and `Recipient` extend abstract `Person`.
 - Runtime polymorphism: both child types override `describe()` and are stored together in `Person[]`.
+- Method overloading: donor search accepts a blood type alone or a blood type plus minimum age.
 - Abstraction: `Person` defines common identity and the abstract `describe()` contract.
 - Arrays of objects and manual add, search, filter, and remove algorithms using loops and a real count.
 - Continuous `while` console menu with `switch` actions.
@@ -46,5 +47,5 @@ The application starts with two demo donors and one demo request. Choose menu op
 
 Data is kept in memory and resets when the program exits. The assignment rubric asks for Java OOP, arrays, menu logic, and validation; persistent storage and medical compatibility rules were not specified. The demo only matches a request to the same blood type. It must not be used for actual medical decisions.
 
-See [`DEFENSE_GUIDE.md`](DEFENSE_GUIDE.md) for a step-by-step explanation and [`PRESENTATION.md`](PRESENTATION.md) for the slide outline.
+See [`DEFENSE_GUIDE.md`](DEFENSE_GUIDE.md) for a step-by-step explanation and [`PRESENTATION.md`](PRESENTATION.md) for the slide outline. The PowerPoint file is [`Blood_Donation_Management_System.pptx`](Blood_Donation_Management_System.pptx).
 
