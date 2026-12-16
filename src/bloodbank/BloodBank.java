@@ -37,9 +37,14 @@ public final class BloodBank {
         return false;
     }
     public Donor[] findDonorsByType(String type) {
+        return findDonorsByType(type, 0);
+    }
+    /** Overloaded search: filter by blood type and a minimum donor age. */
+    public Donor[] findDonorsByType(String type, int minimumAge) {
         if (!BloodType.isValid(type)) throw new IllegalArgumentException("Invalid blood type.");
+        if (minimumAge < 0 || minimumAge > 65) throw new IllegalArgumentException("Minimum age must be 0-65.");
         Donor[] matches=new Donor[donorCount]; int n=0;
-        for(int i=0;i<donorCount;i++) if(donors[i].getBloodType().equalsIgnoreCase(type)) matches[n++]=donors[i];
+        for(int i=0;i<donorCount;i++) if(donors[i].getBloodType().equalsIgnoreCase(type) && donors[i].getAge()>=minimumAge) matches[n++]=donors[i];
         Donor[] result=new Donor[n]; for(int i=0;i<n;i++) result[i]=matches[i]; return result;
     }
     public int getStock(String type) { return stock[indexType(type)]; }
